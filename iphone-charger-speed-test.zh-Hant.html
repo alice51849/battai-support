@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iPhone 充電器快不快？充電測試怎麼做、快充速度等級怎麼看</title>
+<meta name="description" content="想知道手上的充電器是慢充、標準還是快充？整理 iPhone 充電測試的做法：插著電開著 BattAI 幾分鐘，就能看到速度等級與大約功率區間，並說明為什麼這是估計值、什麼情況下不給結果。">
+<link rel="canonical" href="https://open.cait518.cc/battai-support/iphone-charger-speed-test.zh-Hant.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://open.cait518.cc/battai-support/iphone-charger-speed-test.zh-Hant.html">
+<link rel="alternate" hreflang="x-default" href="https://open.cait518.cc/battai-support/iphone-charger-speed-test.zh-Hant.html">
+<meta property="og:title" content="iPhone 充電器快不快？充電測試怎麼做、快充速度等級怎麼看">
+<meta property="og:description" content="想知道手上的充電器是慢充、標準還是快充？整理 iPhone 充電測試的做法：插著電開著 BattAI 幾分鐘，就能看到速度等級與大約功率區間，並說明為什麼這是估計值、什麼情況下不給結果。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://open.cait518.cc/battai-support/iphone-charger-speed-test.zh-Hant.html">
+<meta name="apple-itunes-app" content="app-id=6802423998">
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1d1d1f;--muted:#5f6368;--line:rgba(128,128,128,.22);--accent:#2f6fde;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--fg:#ececf0;--muted:#a3a3ab;--card:#1d1d21;--accent:#7aa7ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang TC","Noto Sans CJK TC","Apple SD Gothic Neo",Roboto,sans-serif}
+a{color:var(--accent)}
+.helpdoc{max-width:820px;margin:0 auto;padding:28px 16px 64px}
+.helpdoc h1{font-size:clamp(26px,4.4vw,36px);line-height:1.3;margin:.2em 0 .4em}
+.helpdoc h2{font-size:clamp(19px,2.8vw,24px);margin:2.1em 0 .6em;scroll-margin-top:16px}
+.helpdoc h3{font-size:17px;margin:1.5em 0 .35em}
+.helpdoc .lede{font-size:17.5px;color:var(--muted);margin:0 0 1.4em}
+.helpdoc .hd-nav{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin:0 0 20px}
+.helpdoc .hd-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.helpdoc .hd-toc a{display:inline-block;padding:5px 12px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;text-decoration:none}
+.helpdoc .tbl{overflow-x:auto;margin:.8em 0}
+.helpdoc table{width:100%;border-collapse:collapse;font-size:15px}
+.helpdoc th,.helpdoc td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.helpdoc th{font-weight:650;white-space:nowrap}
+.helpdoc .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:1em 0}
+.helpdoc .cta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:2.4em 0 1em}
+.helpdoc .cta a.btn{display:inline-block;margin:6px 0;padding:11px 20px;border-radius:999px;background:var(--accent);color:#fff;font-weight:650;text-decoration:none}
+.helpdoc .hd-q{margin:1.4em 0 .3em;font-weight:650;font-size:16.5px}
+.helpdoc .hd-a{margin:0 0 .2em}
+.helpdoc .hd-note{font-size:13px;color:var(--muted);margin-top:2.6em;border-top:1px solid var(--line);padding-top:14px}
+.helpdoc ul,.helpdoc ol{padding-left:1.25em}
+.helpdoc li{margin:.3em 0}
+@media print{.hd-nav,.cta,.hd-toc{display:none}body{background:#fff;color:#000}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "iPhone 充電器快不快？充電測試怎麼做、快充速度等級怎麼看", "description": "想知道手上的充電器是慢充、標準還是快充？整理 iPhone 充電測試的做法：插著電開著 BattAI 幾分鐘，就能看到速度等級與大約功率區間，並說明為什麼這是估計值、什麼情況下不給結果。", "inLanguage": "zh-Hant", "mainEntityOfPage": "https://open.cait518.cc/battai-support/iphone-charger-speed-test.zh-Hant.html", "dateModified": "2026-12-09", "author": {"@type": "Organization", "@id": "https://open.cait518.cc/ios-app-guide/#organization", "name": "Lumi Studio", "url": "https://open.cait518.cc/ios-app-guide/about.html"}, "publisher": {"@type": "Organization", "@id": "https://open.cait518.cc/ios-app-guide/#organization", "name": "Lumi Studio", "url": "https://open.cait518.cc/ios-app-guide/about.html"}, "about": {"@type": "SoftwareApplication", "name": "BattAI: 電池健康分數", "operatingSystem": "iOS", "applicationCategory": "UtilitiesApplication", "url": "https://apps.apple.com/app/id6802423998"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntity": [{"@type": "Question", "name": "充電測試要多久？", "acceptedAnswer": {"@type": "Answer", "text": "插著電、開著 BattAI 幾分鐘，就會給你速度等級和進到電池的大約功率區間。"}}, {"@type": "Question", "name": "任何電量都能測嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不行。只在電量 20～80%、手機沒有偏熱時給結果。"}}, {"@type": "Question", "name": "BattAI 顯示的瓦數是實測值嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不是。蘋果不讓應用程式讀取充電功率，所以 BattAI 用電量上升的速度和電池容量來估計，結果標示為估計。"}}, {"@type": "Question", "name": "BattAI 要註冊帳號嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不用。不用帳號、沒有廣告、沒有伺服器，資料只留在你的 iPhone，不會上傳。"}}]}</script>
+<!-- ls-clickbeacon:start -->
+<script>(function(){var E='https://office.cait518.cc/api/click';function h(e){try{var t=e.target,l=t&&t.closest&&t.closest('a[href]');if(!l||!navigator.sendBeacon)return;var u=new URL(l.href,location.href),s,k,c,q=u.searchParams;if(u.hostname==='apps.apple.com'){s='apple';k=(u.pathname.match(/\/id(\d+)/)||[])[1]||'';c=q.get('ct')||''}else if(u.hostname==='play.google.com'){s='play';var r=new URLSearchParams(q.get('referrer')||'');k=r.get('utm_campaign')||q.get('id')||'';c=r.get('utm_source')||''}else return;navigator.sendBeacon(E,JSON.stringify({p:location.pathname.slice(0,200),a:k.slice(0,100),ct:c.slice(0,64),s:s}))}catch(_){}}document.addEventListener('click',h,true);document.addEventListener('auxclick',h,true)})();</script>
+<!-- ls-clickbeacon:end -->
+<!-- ls-pwa:start -->
+<link rel="manifest" href="/battai-support/manifest.webmanifest">
+<!-- ls-pwa:end -->
+<!-- ls-sharecard:start -->
+<meta property="og:site_name" content="BattAI: Battery Health Score">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://open.cait518.cc/battai-support/assets/og.png?v=7f8d552fb6">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BattAI: Battery Health Score — Charge Alerts, Heat &amp; Widget">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<!-- ls-sharecard:end -->
+</head>
+<body>
+<p class="first-party-disclosure" data-first-party-disclosure="banner" role="note" style="margin:0;padding:8px 16px;background:#f3f4f6;color:#1f2937;border-bottom:1px solid #d1d5db;font-size:13px;line-height:1.5;text-align:center">本站由這些 App 的開發者 Lumi Studio 營運，介紹的是我們自己的 App。</p>
+<main class="helpdoc">
+<nav class="hd-nav"><a href="./">支援首頁</a><a href="help.zh-Hant.html">說明與常見問題</a><a href="https://apps.apple.com/tw/app/id6802423998?pt=118326163&amp;ct=sqa1210_battai_tw_w3&amp;mt=8">BattAI: 電池健康度・檢測分數</a><a href="https://play.google.com/store/apps/details?id=com.alice51849.BattAI&amp;hl=zh-TW&amp;referrer=utm_source%3Dsqa1210_battai_tw_w3%26utm_campaign%3Dbattai" rel="noopener" data-ls-play="nav">Google Play</a></nav>
+<h1>iPhone 充電器快不快？充電測試怎麼做、快充速度等級怎麼看</h1>
+<p class="lede">同樣是插著充電，有的充電器很快、有的慢到讓人懷疑人生。<strong>想知道這顆充電器到底算慢充、標準還是快充</strong>，想先有個大概，可以讓手機插著電、開著 BattAI 幾分鐘，它就會給你速度等級和進到電池的大約功率區間（估計）。這一頁說明它怎麼做、結果怎麼看，以及有哪些限制。本頁的功能說明整理自 BattAI 的 App Store 商店頁。</p>
+<p><strong>本頁目錄</strong></p>
+<ul class="hd-toc"><li><a href="#how">充電測試怎麼做</a></li><li><a href="#limit">什麼時候會給結果，為什麼只是估計</a></li><li><a href="#log">每一次充電都替你記下</a></li><li><a href="#free">不解鎖也能用的，與一次買斷多了什麼</a></li><li><a href="#not">BattAI 不是什麼</a></li><li><a href="#faq">常見問題</a></li></ul>
+<h2 id="how">充電測試怎麼做</h2>
+<ul><li>插著電、開著 BattAI 幾分鐘，就會給你速度等級和進到電池的大約功率區間，例如「快充・約 15～21 瓦（估計）」。</li><li>每顆充電器都能存下來，並排比較。</li></ul>
+<h2 id="limit">什麼時候會給結果，為什麼只是估計</h2>
+<ul><li>只在電量 20～80%、手機沒有偏熱時給結果。</li><li>蘋果不讓應用程式讀取充電功率，所以 BattAI 用電量上升的速度和電池容量來估計，結果是「估計」，不是專業儀器量到的數字。</li></ul>
+<h2 id="log">每一次充電都替你記下</h2>
+<p>再多設一條自動化，每次插上、拔掉都會自動留下一筆，App 沒開也照記：從幾％充到幾％、花了多久，以及速度等級（慢充、標準、快充，估計）。另有每週小結，可以替充電器取名。</p>
+<p><strong>充電器成績單</strong>：用你每一次真實充電，比較各充電器的平均速度；每個充電器有 3 次 80% 以下的充電就能比。</p>
+<h2 id="free">不解鎖也能用的，與一次買斷多了什麼</h2>
+<ul><li><strong>不解鎖也能用</strong>：充電器的速度等級；電量與充電狀態；準時充飽提醒，以及充飽、低電量、過熱提醒；充電紀錄和讀數會一直替你累積，隨時看得到最近 7 天與最近 3 次充電。</li><li><strong>完整版一次買斷，不是訂閱、不會自動扣款</strong>：充電器的功率區間（估計）、比較與成績單、每次充電的完整明細等。</li></ul>
+<h2 id="not">BattAI 不是什麼</h2>
+<p>不是省電、降溫工具，也不會改狀態列的電池圖示。沒有人工智慧分析。</p>
+<div class="cta">
+<p><strong>想知道你的充電器快不快？</strong> 手機插著電、開著 BattAI 幾分鐘，就給你速度等級和大約功率區間（估計）；不用帳號、沒有廣告、沒有伺服器，資料只留在你的 iPhone。</p>
+<p><a class="btn" href="https://apps.apple.com/tw/app/id6802423998?pt=118326163&amp;ct=sqa1210_battai_tw_w3&amp;mt=8">在 App Store 查看 BattAI: 電池健康度・檢測分數</a></p>
+<p><strong>使用 Android？</strong></p>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.alice51849.BattAI&amp;hl=zh-TW&amp;referrer=utm_source%3Dsqa1210_battai_tw_w3%26utm_campaign%3Dbattai" rel="noopener" data-ls-play="cta">在 Google Play 查看 BattAI: 電池健康度・檢測分數</a></p>
+<p>已經在用 BattAI？可以到 App Store 留下評分或評論。 <a href="https://apps.apple.com/app/id6802423998?action=write-review">撰寫評論</a></p>
+</div>
+<h2 id="faq">常見問題</h2>
+<p class="hd-q">充電測試要多久？</p>
+<p class="hd-a">插著電、開著 BattAI 幾分鐘，就會給你速度等級和進到電池的大約功率區間。</p>
+<p class="hd-q">任何電量都能測嗎？</p>
+<p class="hd-a">不行。只在電量 20～80%、手機沒有偏熱時給結果。</p>
+<p class="hd-q">BattAI 顯示的瓦數是實測值嗎？</p>
+<p class="hd-a">不是。蘋果不讓應用程式讀取充電功率，所以 BattAI 用電量上升的速度和電池容量來估計，結果標示為估計。</p>
+<p class="hd-q">BattAI 要註冊帳號嗎？</p>
+<p class="hd-a">不用。不用帳號、沒有廣告、沒有伺服器，資料只留在你的 iPhone，不會上傳。</p>
+<div class="box">BattAI 是獨立 App，與 Apple 無關。充電速度等級與功率區間皆為 BattAI 依電量上升速度與電池容量得出的估計，並非原廠或專業儀器的檢測結果。</div>
+<h2 id="related">相關教學</h2>
+<ul><li><a href="iphone-battery-lifespan.zh-Hant.html">iPhone 電池壽命多久？循環次數與延長壽命</a></li><li><a href="where-to-check-battery-health-ios.zh-Hant.html">iPhone 電池健康度在哪看？</a></li><li><a href="what-is-battai.zh-Hant.html">BattAI 是什麼？</a></li></ul>
+<p class="hd-note">本頁由 BattAI: 電池健康分數 開發者在 AI 協助下撰寫，並對照 App Store 商店頁內容核對。最後更新：2026-12-09。</p>
+</main>
+</body>
+</html>
