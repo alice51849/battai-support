@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>バッテリー劣化は速い？遅い？機種の設計目標と比べて見る方法</title>
+<meta name="description" content="iPhoneのバッテリー劣化が速いのか遅いのか。最大容量の数字だけでなく、機種ごとの設計目標と比べる見方を整理。BattAIが「良し悪し」と「劣化の速さ」を一言で示すしくみ。">
+<link rel="canonical" href="https://open.cait518.cc/battai-support/battery-rekka-hayai-osoi-sekkei-mokuhyou.ja.html">
+<meta property="og:title" content="バッテリー劣化は速い？遅い？機種の設計目標と比べて見る方法">
+<meta property="og:description" content="iPhoneのバッテリー劣化が速いのか遅いのか。最大容量の数字だけでなく、機種ごとの設計目標と比べる見方を整理。BattAIが「良し悪し」と「劣化の速さ」を一言で示すしくみ。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://open.cait518.cc/battai-support/battery-rekka-hayai-osoi-sekkei-mokuhyou.ja.html">
+<meta name="apple-itunes-app" content="app-id=6802423998, affiliate-data=pt=118326163&amp;ct=sqa1210_battai_jp_r1&amp;mt=8">
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1d1d1f;--muted:#5f6368;--line:rgba(128,128,128,.22);--accent:#2f6fde;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--fg:#ececf0;--muted:#a3a3ab;--card:#1d1d21;--accent:#7aa7ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang TC","Noto Sans CJK TC","Apple SD Gothic Neo",Roboto,sans-serif}
+a{color:var(--accent)}
+.helpdoc{max-width:820px;margin:0 auto;padding:28px 16px 64px}
+.helpdoc h1{font-size:clamp(26px,4.4vw,36px);line-height:1.3;margin:.2em 0 .4em}
+.helpdoc h2{font-size:clamp(19px,2.8vw,24px);margin:2.1em 0 .6em;scroll-margin-top:16px}
+.helpdoc h3{font-size:17px;margin:1.5em 0 .35em}
+.helpdoc .lede{font-size:17.5px;color:var(--muted);margin:0 0 1.4em}
+.helpdoc .hd-nav{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin:0 0 20px}
+.helpdoc .hd-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.helpdoc .hd-toc a{display:inline-block;padding:5px 12px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;text-decoration:none}
+.helpdoc .tbl{overflow-x:auto;margin:.8em 0}
+.helpdoc table{width:100%;border-collapse:collapse;font-size:15px}
+.helpdoc th,.helpdoc td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.helpdoc th{font-weight:650;white-space:nowrap}
+.helpdoc .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:1em 0}
+.helpdoc .cta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:2.4em 0 1em}
+.helpdoc .cta a.btn{display:inline-block;margin:6px 0;padding:11px 20px;border-radius:999px;background:var(--accent);color:#fff;font-weight:650;text-decoration:none}
+.helpdoc .hd-q{margin:1.4em 0 .3em;font-weight:650;font-size:16.5px}
+.helpdoc .hd-a{margin:0 0 .2em}
+.helpdoc .hd-note{font-size:13px;color:var(--muted);margin-top:2.6em;border-top:1px solid var(--line);padding-top:14px}
+.helpdoc ul,.helpdoc ol{padding-left:1.25em}
+.helpdoc li{margin:.3em 0}
+@media print{.hd-nav,.cta,.hd-toc{display:none}body{background:#fff;color:#000}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "バッテリー劣化は速い？遅い？機種の設計目標と比べて見る方法", "description": "iPhoneのバッテリー劣化が速いのか遅いのか。最大容量の数字だけでなく、機種ごとの設計目標と比べる見方を整理。BattAIが「良し悪し」と「劣化の速さ」を一言で示すしくみ。", "inLanguage": "ja", "dateModified": "2026-12-10", "mainEntityOfPage": "https://open.cait518.cc/battai-support/battery-rekka-hayai-osoi-sekkei-mokuhyou.ja.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "BattAIは最大容量を自動で読み取れますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。設定のスクリーンショットから数字を読み取り、保存前に確認・修正できます。"}}, {"@type": "Question", "name": "劣化の速さは何と比べますか？", "acceptedAnswer": {"@type": "Answer", "text": "Appleが公開している機種ごとの設計目標と比べます。推定で、メーカーの検査ではありません。"}}, {"@type": "Question", "name": "データが足りないときは？", "acceptedAnswer": {"@type": "Answer", "text": "推測せず、もう一度読み込むよう案内します。"}}, {"@type": "Question", "name": "サブスクリプションはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ありません。フル版は買い切りで、自動課金もありません。"}}]}</script>
+<!-- ls-clickbeacon:start -->
+<script>(function(){var E='https://office.cait518.cc/api/click';function h(e){try{var t=e.target,l=t&&t.closest&&t.closest('a[href]');if(!l||!navigator.sendBeacon)return;var u=new URL(l.href,location.href),s,k,c,q=u.searchParams;if(u.hostname==='apps.apple.com'){s='apple';k=(u.pathname.match(/\/id(\d+)/)||[])[1]||'';c=q.get('ct')||''}else if(u.hostname==='play.google.com'){s='play';var r=new URLSearchParams(q.get('referrer')||'');k=r.get('utm_campaign')||q.get('id')||'';c=r.get('utm_source')||''}else return;navigator.sendBeacon(E,JSON.stringify({p:location.pathname.slice(0,200),a:k.slice(0,100),ct:c.slice(0,64),s:s}))}catch(_){}}document.addEventListener('click',h,true);document.addEventListener('auxclick',h,true)})();</script>
+<!-- ls-clickbeacon:end -->
+<!-- ls-pwa:start -->
+<link rel="manifest" href="/battai-support/manifest.webmanifest">
+<!-- ls-pwa:end -->
+<!-- ls-sharecard:start -->
+<meta property="og:site_name" content="BattAI: Battery Health Score">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://open.cait518.cc/battai-support/assets/og.png?v=7f8d552fb6">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BattAI: Battery Health Score — Charge Alerts, Heat &amp; Widget">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<!-- ls-sharecard:end -->
+</head>
+<body>
+<p class="first-party-disclosure" data-first-party-disclosure="banner" role="note" style="margin:0;padding:8px 16px;background:#f3f4f6;color:#1f2937;border-bottom:1px solid #d1d5db;font-size:13px;line-height:1.5;text-align:center">当サイトは掲載アプリの開発者であるLumi Studioが運営し、自社アプリを紹介しています。</p>
+<main class="helpdoc">
+<nav class="hd-nav"><a href="locales/ja/">サポートトップ</a><a href="help.ja.html">ダウンロード前の質問</a><a href="https://apps.apple.com/jp/app/id6802423998?pt=118326163&amp;ct=sqa1210_battai_jp_r1&amp;mt=8" rel="noopener">BattAI: バッテリー劣化・状態スコア</a><a href="https://play.google.com/store/apps/details?id=com.alice51849.BattAI&amp;referrer=utm_source%3Dsqa1210_battai_jp_r1%26utm_campaign%3Dbattai" rel="noopener" data-ls-play="nav">Google Play</a></nav>
+<h1>バッテリー劣化は速い？遅い？機種の設計目標と比べる</h1>
+<aside class="quick-answer cta" style="border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0"><h2 style="margin-top:0">結論</h2><p>設定でわかるのは今日の最大容量です。BattAIはその数字が良いのか悪いのか、機種の設計目標と比べて減り方が速いのか遅いのかを伝えます。劣化の速さは推定で、メーカーの検査ではありません。</p><p><a class="btn" href="https://apps.apple.com/jp/app/id6802423998?pt=118326163&amp;ct=sqa1210_battai_jp_r1&amp;mt=8" rel="noopener">App Store で見る</a> <a class="btn" href="https://play.google.com/store/apps/details?id=com.alice51849.BattAI&amp;referrer=utm_source%3Dsqa1210_battai_jp_r1%26utm_campaign%3Dbattai" rel="noopener" data-ls-play="cta">Google Play で見る</a></p></aside>
+<p class="lede">最大容量が「87%」と出ても、それが<strong>普通なのか、減りが速いのか</strong>までは設定アプリでは分かりません。ここではバッテリー劣化を、数字と機種の目安の両方から見る方法を説明します。</p>
+<p><strong>このページの内容</strong></p>
+<ul class="hd-toc"><li><a href="#good">まず「良し悪し」：3つのどれか</a></li><li><a href="#speed">次に「劣化の速さ」</a></li><li><a href="#how">読み取りかた</a></li><li><a href="#when">いつ交換するか</a></li><li><a href="#privacy">プライバシー</a></li><li><a href="#faq">よくある質問</a></li></ul>
+<h2 id="good">まず「良し悪し」：3つのどれか</h2>
+<ul><li>とても良い</li><li>通常の範囲</li><li>Appleのバッテリーサービスの目安である80%を下回っている</li></ul>
+<h2 id="speed">次に「劣化の速さ」</h2>
+<p>Appleが公開している機種ごとの設計目標と比べて、劣化が<strong>遅い・同じくらい・速い</strong>のどれかを示します。これは推定で、メーカーの検査ではありません。機種・設計容量・設計目標のデータはiPhoneの機種が対象です。</p>
+<h2 id="how">読み取りかた</h2>
+<p>「設定＞バッテリー＞バッテリーの状態」のスクリーンショットを撮り、BattAIで選ぶと、iPhone上で数字を読み取ります。保存前に必ず確認・修正できます。BattAIは最大容量を自分では読み取れません。どの数字にも、出どころと日付を表示します。</p>
+<h2 id="when">いつ交換するか</h2>
+<p>80%のラインを引いた自分の最大容量カーブと、80%まで下がる時期の見込み（季節や範囲で表示、推定）を確認できます。データが足りないときは推測せず、もう一度読み込むよう案内します。これらはフル版（買い切り）の機能です。</p>
+<h2 id="privacy">プライバシー</h2>
+<p>アカウント不要、広告なし、サーバーなし。データはiPhoneの中だけに残り、アップロードされません。</p>
+<div class="cta">
+<p>自分のバッテリー劣化は速いのか遅いのか。BattAIで最大容量を読み込んで、一言で確かめます。</p>
+<p><a class="btn" href="https://apps.apple.com/jp/app/id6802423998?pt=118326163&amp;ct=sqa1210_battai_jp_r1&amp;mt=8" rel="noopener">App Store で BattAI: バッテリー劣化・状態スコア を見る</a></p>
+<p><strong>Android をお使いですか？</strong></p>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.alice51849.BattAI&amp;referrer=utm_source%3Dsqa1210_battai_jp_r1%26utm_campaign%3Dbattai" rel="noopener" data-ls-play="cta">Google Play で BattAI: バッテリー劣化・状態スコア を見る</a></p>
+</div>
+<h2 id="faq">よくある質問</h2>
+<p class="hd-q">BattAIは最大容量を自動で読み取れますか？</p>
+<p class="hd-a">いいえ。設定のスクリーンショットから数字を読み取り、保存前に確認・修正できます。</p>
+<p class="hd-q">劣化の速さは何と比べますか？</p>
+<p class="hd-a">Appleが公開している機種ごとの設計目標と比べます。推定で、メーカーの検査ではありません。</p>
+<p class="hd-q">データが足りないときは？</p>
+<p class="hd-a">推測せず、もう一度読み込むよう案内します。</p>
+<p class="hd-q">サブスクリプションはありますか？</p>
+<p class="hd-a">ありません。フル版は買い切りで、自動課金もありません。</p>
+<div class="box"><p>BattAI は Apple とは関係のない独立したアプリです。BattAI のバッテリー状態スコアや劣化の速さの判定は BattAI の独自の推定で、メーカーの検査ではありません。バッテリーの交換・修理の判断は Apple または正規サービスプロバイダにご相談ください。</p></div>
+<h2 id="related">関連ガイド</h2>
+<ul><li><a href="battery-max-capacity-before-replacing.ja.html">バッテリー最大容量が下がったら</a></li><li><a href="iphone-battery-lifespan.ja.html">iPhoneのバッテリー寿命の目安は？</a></li><li><a href="battery-degradation-or-usage.ja.html">バッテリー劣化か、使い方か？</a></li></ul>
+<p class="hd-note">このページは BattAI: バッテリー劣化・状態スコア の開発者が AI の補助を受けて作成し、App Store の掲載内容と照合しました。最終更新：2026-12-10。</p>
+</main>
+</body>
+</html>
