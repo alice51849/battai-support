@@ -40,7 +40,7 @@ a{color:var(--accent)}
 @media print{.hd-nav,.cta,.hd-toc{display:none}body{background:#fff;color:#000}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "iPhoneのバッテリー診断アプリでわかること・わからないこと", "description": "iPhoneのバッテリー診断アプリは何を読み取れて、何を読み取れないのか。アプリが使えるデータの範囲、診断結果の点数の読み方、買い切りのアプリを選ぶときに確かめたいことをQ&A形式でまとめました。", "inLanguage": "ja", "dateModified": "2026-11-11", "mainEntityOfPage": "https://open.cait518.cc/battai-support/battery-diagnosis-app-what-it-can-read.ja.html"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "バッテリー診断アプリは、iPhoneから何を読み取れますか？", "acceptedAnswer": {"@type": "Answer", "text": "システムの公開APIで得られるのは、電池残量、充電状態、低電力モード、デバイス全体の熱状態、時刻です。BattAIはこれらを記録して、消費・充電・発熱の分析にまとめます。"}}, {"@type": "Question", "name": "バッテリーの温度や電圧は診断できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できません。バッテリーの温度・電圧・電流はアプリから読み取れません。BattAIの「熱」はデバイス全体の熱状態を指します。"}}, {"@type": "Question", "name": "「設定」の数字は自動で取り込まれますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。「設定」→「バッテリー」に表示される数字を入力するか、システムの解析データ（log-aggregatedファイル）から取り込みます。取り込み時に読むのは充放電回数・公称充電容量・設計容量だけで、ほかの内容はすぐ破棄します。"}}, {"@type": "Question", "name": "診断結果の点数は公式の数値ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。BattAIのバッテリー状態スコアは、BattAIが公開しているルールで計算する独自の目安です。公式・メーカーの数値ではなく、あと何年使えるかを約束するものでもありません。"}}, {"@type": "Question", "name": "診断を始めてすぐに結果は出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "「設定」の数字を入力するとスコアはすぐに出ます。消費と発熱は最初の記録のあと、充電の分析は最初の充電を終えたあとに表示され、推移は最初の数日で充実していきます。"}}, {"@type": "Question", "name": "診断データはどこに送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "どこにも送られません。アカウント、利用解析、追跡、他社SDK、通信はなく、データはこの端末に保存されます。ペアリングしたApple Watchには最小限のスナップショットだけを送ります。"}}, {"@type": "Question", "name": "サブスクリプションはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ありません。分析機能は1回の購入で使えるようになり、自動課金もありません。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "バッテリー診断アプリは、iPhoneから何を読み取れますか？", "acceptedAnswer": {"@type": "Answer", "text": "電池残量や充電状態などです。BattAIはこれらを記録して、あとどれくらい使えるか（推定）、夜間の電池消費、充電の記録にまとめます。"}}, {"@type": "Question", "name": "バッテリーの温度や電圧は診断できますか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhoneでは、バッテリー自体の温度・電圧・電流はアプリから読み取れません。Android版は、システムが報告する値を表示します（機種によって差があります）。本体が熱くなっているときは通知でお知らせします。"}}, {"@type": "Question", "name": "「設定」の数字は自動で取り込まれますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。「設定」の「バッテリーの状態」のスクリーンショットから読み込むか、自分で入力します。保存前に確認・修正できます。"}}, {"@type": "Question", "name": "診断結果の点数は公式の数値ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。BattAI のスコアは独自の目安です。公式・メーカーの数値ではなく、あと何年使えるかを約束するものでもありません。"}}, {"@type": "Question", "name": "診断を始めてすぐに結果は出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "最大容量を読み込むと判定はすぐに出ます。充電の記録と夜間の電池消費は、記録がたまってから表示されます。"}}, {"@type": "Question", "name": "診断データはどこに送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "どこにも送られません。アカウント不要、広告なし、サーバーなしで、データはこの端末に保存されます。"}}, {"@type": "Question", "name": "サブスクリプションはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ありません。全履歴やカーブなど、フル版の機能は1回の購入で使えるようになり、自動課金もありません。"}}]}</script>
 <!-- ls-clickbeacon:start -->
 <script>(function(){var E='https://office.cait518.cc/api/click';function h(e){try{var t=e.target,l=t&&t.closest&&t.closest('a[href]');if(!l||!navigator.sendBeacon)return;var u=new URL(l.href,location.href),s,k,c,q=u.searchParams;if(u.hostname==='apps.apple.com'){s='apple';k=(u.pathname.match(/\/id(\d+)/)||[])[1]||'';c=q.get('ct')||''}else if(u.hostname==='play.google.com'){s='play';var r=new URLSearchParams(q.get('referrer')||'');k=r.get('utm_campaign')||q.get('id')||'';c=r.get('utm_source')||''}else return;navigator.sendBeacon(E,JSON.stringify({p:location.pathname.slice(0,200),a:k.slice(0,100),ct:c.slice(0,64),s:s}))}catch(_){}}document.addEventListener('click',h,true);document.addEventListener('auxclick',h,true)})();</script>
 <!-- ls-clickbeacon:end -->
@@ -67,37 +67,37 @@ a{color:var(--accent)}
 <p class="lede">「バッテリー診断」をうたうアプリはたくさんありますが、iPhoneのアプリが読み取れるデータには決まった範囲があります。<strong>何がわかって、何がわからないのか</strong>を先に知っておくと、診断結果を過信せず、自分に合ったアプリを選びやすくなります。</p>
 <h2 id="range">アプリが読み取れるデータ・読み取れないデータ</h2>
 <div class="tbl"><table><thead><tr><th>データ</th><th>アプリから</th><th>BattAIでの扱い</th></tr></thead><tbody>
-<tr><td>電池残量・充電状態</td><td>読み取れる</td><td>記録して、1時間あたりの消費や充電の範囲・速度にまとめる</td></tr>
+<tr><td>電池残量・充電状態</td><td>読み取れる</td><td>記録して、あとどれくらい使えるか（推定）や充電の範囲・速度レベルにまとめる</td></tr>
 <tr><td>低電力モード・時刻</td><td>読み取れる</td><td>記録に使う</td></tr>
-<tr><td>デバイス全体の熱状態</td><td>読み取れる</td><td>7日間のデバイスの熱、発熱の通知に使う</td></tr>
-<tr><td>「設定」のバッテリーの状態の数字</td><td>読み取れない</td><td>入力するか、システムの解析データから取り込む</td></tr>
-<tr><td>バッテリーの温度・電圧・電流</td><td>読み取れない</td><td>扱わない</td></tr>
+<tr><td>デバイス全体の熱状態</td><td>読み取れる</td><td>発熱の通知に使う</td></tr>
+<tr><td>「設定」のバッテリーの状態の数字</td><td>読み取れない</td><td>スクリーンショットから読み込むか、入力する</td></tr>
+<tr><td>バッテリーの温度・電圧・電流</td><td>iPhoneでは読み取れない</td><td>Android版のみ、システムが報告する値を表示</td></tr>
 </tbody></table></div>
 <h2 id="qa">よくある疑問</h2>
 <p class="hd-q">バッテリー診断アプリは、iPhoneから何を読み取れますか？</p>
-<p class="hd-a">システムの公開APIで得られるのは、電池残量、充電状態、低電力モード、デバイス全体の熱状態、時刻です。BattAIはこれらを記録して、消費・充電・発熱の分析にまとめます。</p>
+<p class="hd-a">電池残量や充電状態などです。BattAIはこれらを記録して、あとどれくらい使えるか（推定）、夜間の電池消費、充電の記録にまとめます。</p>
 <p class="hd-q">バッテリーの温度や電圧は診断できますか？</p>
-<p class="hd-a">できません。バッテリーの温度・電圧・電流はアプリから読み取れません。BattAIの「熱」はデバイス全体の熱状態を指します。</p>
+<p class="hd-a">iPhoneでは、バッテリー自体の温度・電圧・電流はアプリから読み取れません。Android版は、システムが報告する値を表示します（機種によって差があります）。本体が熱くなっているときは通知でお知らせします。</p>
 <p class="hd-q">「設定」の数字は自動で取り込まれますか？</p>
-<p class="hd-a">いいえ。「設定」→「バッテリー」に表示される数字を入力するか、システムの解析データ（log-aggregatedファイル）から取り込みます。取り込み時に読むのは充放電回数・公称充電容量・設計容量だけで、ほかの内容はすぐ破棄します。</p>
+<p class="hd-a">いいえ。「設定」の「バッテリーの状態」のスクリーンショットから読み込むか、自分で入力します。保存前に確認・修正できます。</p>
 <p class="hd-q">診断結果の点数は公式の数値ですか？</p>
-<p class="hd-a">いいえ。BattAIのバッテリー状態スコアは、BattAIが公開しているルールで計算する独自の目安です。公式・メーカーの数値ではなく、あと何年使えるかを約束するものでもありません。</p>
+<p class="hd-a">いいえ。BattAI のスコアは独自の目安です。公式・メーカーの数値ではなく、あと何年使えるかを約束するものでもありません。</p>
 <p class="hd-q">診断を始めてすぐに結果は出ますか？</p>
-<p class="hd-a">「設定」の数字を入力するとスコアはすぐに出ます。消費と発熱は最初の記録のあと、充電の分析は最初の充電を終えたあとに表示され、推移は最初の数日で充実していきます。</p>
+<p class="hd-a">最大容量を読み込むと判定はすぐに出ます。充電の記録と夜間の電池消費は、記録がたまってから表示されます。</p>
 <p class="hd-q">診断データはどこに送られますか？</p>
-<p class="hd-a">どこにも送られません。アカウント、利用解析、追跡、他社SDK、通信はなく、データはこの端末に保存されます。ペアリングしたApple Watchには最小限のスナップショットだけを送ります。</p>
+<p class="hd-a">どこにも送られません。アカウント不要、広告なし、サーバーなしで、データはこの端末に保存されます。</p>
 <p class="hd-q">サブスクリプションはありますか？</p>
-<p class="hd-a">ありません。分析機能は1回の購入で使えるようになり、自動課金もありません。</p>
+<p class="hd-a">ありません。全履歴やカーブなど、フル版の機能は1回の購入で使えるようになり、自動課金もありません。</p>
 <h2 id="choose">診断アプリを選ぶときに確かめたいこと</h2>
-<ol><li><strong>情報源と限界が書かれているか</strong>：読み取れないはずのデータを「測定」と書いていないか。</li><li><strong>点数の理由がわかるか</strong>：点数だけでなく、何が点数を下げているのかが示されるか。BattAIは容量・充放電回数・使用期間・熱への曝露・充電習慣のうち、いちばんの要因を表示します。</li><li><strong>データの行き先</strong>：アカウント登録や通信が必要か、データが端末の外に出るか。</li><li><strong>支払いのしかた</strong>：サブスクリプションで払い続けるのか、1回の購入で済むのか。</li></ol>
-<p>BattAI は、広告・アカウント・利用解析・追跡・他社SDK・通信のないバッテリー診断アプリです。分析機能はサブスクリプションではなく1回の購入で使えるようになり、自動課金もありません。売却用レポート（各値の情報源つきの1ページ）をPDFやPNGで保存して、買い手や修理店に渡すこともできます。</p>
+<ol><li><strong>情報源と限界が書かれているか</strong>：読み取れないはずのデータを「測定」と書いていないか。</li><li><strong>点数の理由がわかるか</strong>：点数だけでなく、何が点数を下げているのかが示されるか。BattAIのケアスコアは、いちばん減点されている習慣を表示します。</li><li><strong>データの行き先</strong>：アカウント登録や通信が必要か、データが端末の外に出るか。</li><li><strong>支払いのしかた</strong>：サブスクリプションで払い続けるのか、1回の購入で済むのか。</li></ol>
+<p>BattAI は、アカウント不要・広告なし・サーバーなしのバッテリー診断アプリです。全履歴やカーブなど、フル版の機能は1回の購入で使えるようになり、自動課金もありません。フル版では、1ページのバッテリーパスポートを書類または縦長画像で書き出して、買い手や修理店に渡すこともできます。</p>
 <div class="cta">
-<p>読み取れる範囲を正直に示すバッテリー診断を。BattAI のスコアは、いちばんの要因と情報源つきで表示されます。</p>
+<p>読み取れる範囲を正直に示すバッテリー診断を。BattAI のケアスコアは、いちばんの減点とあわせて表示されます。</p>
 <p><a class="btn" href="https://apps.apple.com/jp/app/id6802423998?pt=118326163&amp;ct=sqa1111_battai_jp_w1&amp;mt=8">App Store で BattAI: バッテリー劣化・状態スコア を見る</a></p>
 <p><strong>Android をお使いですか？</strong></p>
 <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.alice51849.BattAI&amp;referrer=utm_source%3Dsqa1111_battai_jp_w1%26utm_campaign%3Dbattai" rel="noopener" data-ls-play="cta">Google Play で BattAI: バッテリー劣化・状態スコア を見る</a></p>
 </div>
-<div class="box"><p>BattAI は Apple とは関係のない独立したアプリです。BattAI のバッテリー状態スコアは BattAI が公開しているルールで計算する独自の指標で、iOS の「設定」に表示される「バッテリーの状態」の数値ではありません。バッテリーの交換・修理の判断は Apple または正規サービスプロバイダにご相談ください。</p></div>
+<div class="box"><p>BattAI は Apple とは関係のない独立したアプリです。BattAI のスコアは独自の指標で、iOS の「設定」に表示される「バッテリーの状態」の数値ではありません。バッテリーの交換・修理の判断は Apple または正規サービスプロバイダにご相談ください。</p></div>
 <p class="hd-note">このページは BattAI の開発者が AI の補助を受けて作成し、App Store の掲載内容と照合しました。最終更新：2026-11-11。</p>
 </main>
 </body>
