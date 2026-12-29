@@ -41,9 +41,6 @@ tr.ours td{background:var(--ours)}
 <!-- ls-clickbeacon:start -->
 <script>(function(){var E='https://office.cait518.cc/api/click';function h(e){try{var t=e.target,l=t&&t.closest&&t.closest('a[href]');if(!l||!navigator.sendBeacon)return;var u=new URL(l.href,location.href),s,k,c,q=u.searchParams;if(u.hostname==='apps.apple.com'){s='apple';k=(u.pathname.match(/\/id(\d+)/)||[])[1]||'';c=q.get('ct')||''}else if(u.hostname==='play.google.com'){s='play';var r=new URLSearchParams(q.get('referrer')||'');k=r.get('utm_campaign')||q.get('id')||'';c=r.get('utm_source')||''}else return;navigator.sendBeacon(E,JSON.stringify({p:location.pathname.slice(0,200),a:k.slice(0,100),ct:c.slice(0,64),s:s}))}catch(_){}}document.addEventListener('click',h,true);document.addEventListener('auxclick',h,true)})();</script>
 <!-- ls-clickbeacon:end -->
-<!-- ls-pwa:start -->
-<link rel="manifest" href="/battai-support/manifest.webmanifest">
-<!-- ls-pwa:end -->
 <!-- ls-sharecard:start -->
 <meta property="og:site_name" content="BattAI: Battery Health Score">
 <meta property="og:locale" content="ko_KR">
@@ -79,7 +76,7 @@ tr.ours td{background:var(--ours)}
 </tbody>
 </table></div>
 <p>이 지원 사이트의 앱 ‘BattAI: 배터리 성능·상태 점수’은(는) 이번 검색의 상위 10개에 들지 않았습니다. 2026-12-28에 저희가 측정한 순위에서는 이 검색어로 10번째였습니다.</p>
-<p>참고로 같은 API가 ‘BattAI: 배터리 성능·상태 점수’에 대해 돌려준 값은 아직 평가 없음, 가격 무료, 최근 업데이트 2026-12-17입니다(2026-12-21 수집).</p>
+<p>참고로 같은 API가 ‘BattAI: 배터리 성능·상태 점수’에 대해 돌려준 값은 아직 평가 없음, 가격 무료, 최근 업데이트 2026-12-17입니다(2026-12-29 수집).</p>
 <h2>고르는 방법</h2>
 <ol class="tips"><li>평균 평점은 평가 수와 함께 보세요. 평가 30개에 평균 4.8보다 평가 3만 개에 평균 4.6이 훨씬 믿을 만합니다. 최근 업데이트가 몇 달 이내라면 지금도 관리되고 있고 새 iOS에 맞춰지고 있다는 신호입니다.</li><li>앱이 요구하는 권한과 그 이유를 확인하세요. 기기에서 무언가를 측정하거나 변환하는 도구라면 보통 연락처, 위치, 계정이 필요 없습니다.</li><li>먼저 호환성을 확인하세요. App Store 페이지에 필요한 iOS 버전과 지원 기기가 나와 있고, 측정 도구는 오래된 iPhone 모델에서 결과가 달라질 수 있습니다.</li><li>가격 열은 표시 가격일 뿐입니다. 무료 앱 중 상당수는 구독이나 앱 내 구입이 있는데, 이 API에는 나오지 않습니다. 오래 쓰기 전에 App Store 페이지의 ‘앱 내 구입’ 항목을 확인하세요.</li></ol>
 <h2>다운로드 링크</h2>
